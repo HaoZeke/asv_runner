@@ -1,0 +1,15 @@
+# asv_runner
+
+> Core benchmark discovery, execution, and result serialization primitives for airspeed velocity (`asv`).
+
+## Links
+- Documentation: https://asv.readthedocs.io/projects/asv-runner/en/latest/
+- Source: https://github.com/airspeed-velocity/asv_runner
+- PyPI: https://pypi.org/project/asv-runner/
+
+## Key Modules
+- `asv_runner.benchmarks`: Base benchmark types (`TimeBenchmark`, `MemBenchmark`, `PeakMemBenchmark`, `TrackBenchmark`) and discovery helpers.
+- `asv_runner.discovery`: Benchmark module scanning and parameter matrix expansion.
+- `asv_runner.run`: Benchmark runner CLI entry points and timing/profiling loops.
+- `asv_runner.statistics`: Robust summary statistics and confidence interval helpers.
+- `asv_runner.server`: Subprocess communication protocol between `asv` and benchmark workers.

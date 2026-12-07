@@ -48,11 +48,13 @@ exclude_patterns = []
 
 html_theme = "furo"
 html_static_path = ["_static"]
+html_extra_path = ["robots.txt", "llms.txt"]
+html_baseurl = "https://asv.readthedocs.io/projects/asv-runner/en/latest/"
 
 html_theme_options = {
-    "source_repository": "https://github.com/HaoZeke/asv_runner/",
+    "source_repository": "https://github.com/airspeed-velocity/asv_runner/",
     "source_branch": "main",
-    "source_directory": "docs/",
+    "source_directory": "docs/source/",
 }
 
 
